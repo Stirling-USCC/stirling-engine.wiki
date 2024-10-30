@@ -81,7 +81,7 @@ sudo dnf groupinstall "Development Tools"
 sudo dnf install gdb cmake
 ```
 
-> [!courtion]
+> [!caution]
 > I haven't tested this
 
 ## 3. (Optional) Install Doxygen
