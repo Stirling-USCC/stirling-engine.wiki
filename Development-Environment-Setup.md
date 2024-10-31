@@ -30,7 +30,7 @@ winget install Microsoft.VisualStudio.2022.BuildTools
 ```
 
 > [!note]
-> The msbuild tools are normally distributed with versions of the Visual Studio IDE, so if you already have the full version of Visual Studio 2022 installed, you may already have them. However, *you do not need a full Visual Studio installation!*If you'd like to save space, install *only* the command-line build tools.
+> The msbuild tools are normally distributed with versions of the Visual Studio IDE, so if you already have the full version of Visual Studio 2022 installed, you may already have them. However, *you do not need a full Visual Studio installation!* If you'd like to save space, install *only* the command-line build tools.
 
 Once they're installed, do the following:
 
@@ -135,7 +135,7 @@ code .
 ## 5. Install Recommended Extensions
 
 When you open the repository in VS Code, a prompt will likely appear suggesting recommended extensions for this project (such as the C++ and CMake Tools extensions). Click Install to add them.
-Alternatively, you can manually install the extensions from recommended section of the the Extensions tab.
+Alternatively, you can manually install the extensions from the recommended section of the Extensions sidebar tab.
 
 ## 6. Set the CMake Target
 
@@ -145,8 +145,8 @@ Alternatively, you can manually install the extensions from recommended section 
 
 ## 7. Run the Program!
 
-Choose "Start Debugging" from the "Run" menu, or press <kbd>f8</kbd<. You should see a blank window appear titled "Stirling Engine" if it worked.
+Press the play button in the status bar, choose "Start Debugging" from the "Run" menu, or press <kbd>f8</kbd>. You should see a blank window appear titled "Stirling Engine" if it worked.
 
 --------
 
-And that’s it! You’re ready to start contributing to the Stirling Engine project. If you run into any setup issues, reach out in the project's Discord chat.
+And that’s it! You’re ready to start contributing to the Stirling Engine project. If you run into any setup issues, reach out in the project's Discord chat, or [open an issue](https://github.com/stirling-uscc/stirling-engine/issues/new).
